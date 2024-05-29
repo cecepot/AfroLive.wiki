@@ -15,9 +15,9 @@
 
 * As a user, I want to browse and view detailed event listings on the `/events` route, so I can discover interesting events and make plans to attend them.
 
-* As an event organizer, I want to update event information on the `/events/edit/:eventId` route when there are changes to the details, so attendees have the most accurate and up-to-date information.
+* As a user with an upcoming event, I want to update event information on the `/events/edit/:eventId` route when there are changes to the details, so attendees have the most accurate and up-to-date information.
 
-* As an event organizer, I want to delete or cancel events on the `/events/delete/:eventId` route when necessary, so I can manage my event schedule effectively and inform potential attendees promptly.
+* As a user with an upcoming event, I want to delete or cancel events on the `/events/delete/:eventId` route when necessary, so I can manage my event schedule effectively and inform potential attendees promptly.
 ***
 
 ## **Favorites/Bookmarks**

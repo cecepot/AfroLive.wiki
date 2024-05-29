@@ -8,10 +8,10 @@
 ## Event Listings
 
 
-- Create: Organizers can create new event listings with details like date, time, venue, and performers.
+- Create: Users can create(organize) new event listings with details like date, time, venue, and performers.
 - Read: Users can browse and view event details.
-- Update: Organizers can update event information.
-- Delete: Organizers can delete or cancel events.
+- Update: Users can update event information.
+- Delete: Users can delete or cancel events.
 > Event categories include concerts, festivals, live performances and album release parties
 ***
 

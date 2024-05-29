@@ -1,4 +1,4 @@
-![database schema](https://res.cloudinary.com/dv9oyy79u/image/upload/v1716998389/Screenshot_2024-05-29_083345_tuwy9f.png)
+![database schema](https://res.cloudinary.com/dv9oyy79u/image/upload/v1716998479/Untitled_2_gzju5b.png)
 
 ## Backend Routes
 ***

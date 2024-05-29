@@ -19,6 +19,10 @@
 - POST /api/events/ - Creates a new event
 - PUT /api/events/:id - Updates an existing event
 - DELETE /api/events/:id - Deletes an event
+- GET /api/:eventId/artists/ - Returns all artists for a specific event
+- POST /api/:eventId/artists/ - Creates a new artist for a specific event
+- PUT /api/:eventId/artists/:id - Updates an existing artist for a specific event
+- DELETE /api/:eventId/artists/:id - Deletes an artist for a specific event
 
 > Tickets
 - GET /api/tickets/ - Returns the information for all tickets

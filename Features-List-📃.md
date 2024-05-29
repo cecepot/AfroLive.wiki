@@ -12,6 +12,7 @@
 - Read: Users can browse and view event details.
 - Update: Organizers can update event information.
 - Delete: Organizers can delete or cancel events.
+> Event categories include concerts, festivals, live performances and album release parties
 ***
 
 ## Favorites/Bookmarks

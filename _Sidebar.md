@@ -1,1 +1,1 @@
-AfroLive currently promotes events within the _DMV_ as well as _New York_ and its environs
+AfroLive currently lists tickets for events within the _DMV_ as well as _New York_ and its environs
